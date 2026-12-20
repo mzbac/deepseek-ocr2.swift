@@ -79,4 +79,4 @@ DeepSeekOCR2CLI --help
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+[MITNC-1.0](LICENSE) applies only to original code and documentation by Anchen Li. Upstream code, including adaptations of mlx-swift-lm, retains its original terms. Model weights and test fixtures are excluded. Third-party materials remain subject to their own terms. See [LICENSE-APACHE](LICENSE-APACHE) for the original Apache-2.0 terms and notices.
